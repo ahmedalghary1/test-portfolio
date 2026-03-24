@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXE | Creative Director & Graphic Designer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;1,700&family=IBM+Plex+Sans+Arabic:wght@300;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="preloader">
+        <div class="loader-line"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">LUXE<span>.</span></a>
+            <div class="nav-links">
+                <a href="#about" data-i18n="nav-about">About</a>
+                <a href="#portfolio" data-i18n="nav-work">Work</a>
+                <a href="#contact" data-i18n="nav-contact">Contact</a>
+                <button id="lang-toggle" class="lang-btn">العربية</button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=2000" alt="Designer">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="reveal-text">
+                <span data-i18n="hero-name">Alex Sterling</span><br>
+                <em data-i18n="hero-title">Visual Alchemist</em>
+            </h1>
+            <a href="#portfolio" class="cta-btn fade-in">
+                <span data-i18n="cta-text">View Work</span>
+                <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8.14645 3.14645C8.34171 2.95118 8.65829 2.95118 8.85355 3.14645L12.8536 7.14645C13.0488 7.34171 13.0488 7.65829 12.8536 7.85355L8.85355 11.8536C8.65829 12.0488 8.34171 12.0488 8.14645 11.8536C7.95118 11.6583 7.95118 11.3417 8.14645 11.1464L11.2929 8H2.5C2.22386 8 2 7.77614 2 7.5C2 7.22386 2.22386 7 2.5 7H11.2929L8.14645 3.85355C7.95118 3.65829 7.95118 3.34171 8.14645 3.14645Z" fill="currentColor"></path></svg>
+            </a>
+        </div>
+    </section>
+
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text scroll-reveal">
+                    <h2 data-i18n="about-head">The Philosophy</h2>
+                    <p data-i18n="about-p1">Crafting digital experiences that bridge the gap between human emotion and commercial function. Minimalist by nature, impactful by design.</p>
+                </div>
+                <div class="skills-grid scroll-reveal">
+                    <div class="skill-item"><span>Brand Identity</span></div>
+                    <div class="skill-item"><span>UI/UX Strategy</span></div>
+                    <div class="skill-item"><span>Motion Graphics</span></div>
+                    <div class="skill-item"><span>Typography</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio section">
+        <div class="container">
+            <div class="portfolio-grid">
+                <div class="work-card scroll-reveal">
+                    <div class="video-container">
+                        <video loop muted playsinline preload="none" poster="thumb1.jpg">
+                            <source src="https://player.vimeo.com/external/494252666.sd.mp4?s=7220d612535245465376ba20df0555627685600f&profile_id=164&oauth2_token_id=57447761" type="video/mp4">
+                        </video>
+                        <div class="work-overlay">
+                            <h3 data-i18n="work1-title">Ethereal Branding</h3>
+                            <p data-i18n="work-cat">Identity Design</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="work-card scroll-reveal">
+                    <div class="video-container">
+                        <video loop muted playsinline preload="none">
+                            <source src="https://player.vimeo.com/external/517090025.sd.mp4?s=f022416f46141a04b868bc9281358359b3a0f370&profile_id=164&oauth2_token_id=57447761" type="video/mp4">
+                        </video>
+                        <div class="work-overlay">
+                            <h3 data-i18n="work2-title">Noir Editorial</h3>
+                            <p data-i18n="work-cat">Print & Layout</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="work-card scroll-reveal">
+                    <div class="video-container">
+                        <video loop muted playsinline preload="none">
+                            <source src="https://player.vimeo.com/external/392040265.sd.mp4?s=0162a5cf3845b412999710f2747d3d13233b8a1e&profile_id=164&oauth2_token_id=57447761" type="video/mp4">
+                        </video>
+                        <div class="work-overlay">
+                            <h3 data-i18n="work3-title">Urban Motion</h3>
+                            <p data-i18n="work-cat">3D Visualization</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="contact section">
+        <div class="container">
+            <h2 class="scroll-reveal" data-i18n="contact-head">Let's create something iconic.</h2>
+            <a href="mailto:hello@luxe.com" class="email-link scroll-reveal">hello@luxe.com</a>
+            <div class="social-links scroll-reveal">
+                <a href="#">Behance</a>
+                <a href="#">Dribbble</a>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
